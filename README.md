@@ -99,6 +99,15 @@ BB10 不允许普通应用装包，但 root 之后系统 `installer` 服务监�
 - VoLTE：[OctoLab / bb10-volte](https://github.com/Octo-o-o-o/bb10-volte)（PolyForm Noncommercial 1.0.0）
 - 原厂固件版权归 BlackBerry Limited；本仓库**不包含**任何固件或第三方二进制。
 
+## 上游反馈
+
+本仓库的实测结论已作为 issue 提交给上游：
+
+- [bb10-volte #11](https://github.com/Octo-o-o-o/bb10-volte/issues/11) — `SQW100-1` + 电信 `460-11` 实机报告：通话通过、短信缺陷、`provider_lifecycle` 闸出现在错误入口、macOS r43 与手机端载荷的版本落差。
+- [bb10-macos-guide #1](https://github.com/7noemo/bb10-macos-guide/issues/1) — macOS 侧装 BAR 的五条兼容性补充：`scp -O`、OpenSSH 6.2 算法、job 权限、私钥选择、下载完整性。
+
+issue 原文见 [`docs/upstream/`](docs/upstream/)。
+
 ## 许可
 
 本仓库的脚本与文档：MIT（见 `LICENSE`）。
